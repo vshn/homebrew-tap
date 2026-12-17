@@ -5,12 +5,12 @@
 class Espejote < Formula
   desc "An in-cluster templating controller."
   homepage "https://github.com/vshn/espejote"
-  version "0.23.0"
+  version "0.23.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vshn/espejote/releases/download/v0.23.0/espejote_0.23.0_darwin_amd64.tar.gz"
-      sha256 "2acca900932b1cb4637059649ecb9cf19628099ed2e054bd84f07e091ab79188"
+      url "https://github.com/vshn/espejote/releases/download/v0.23.1/espejote_0.23.1_darwin_amd64.tar.gz"
+      sha256 "687a03a91ba74b0d6cb512943982a4250638c73e56233d1250600d7fc73eff1b"
 
       define_method(:install) do
         bin.install "espejote"
@@ -20,8 +20,8 @@ class Espejote < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vshn/espejote/releases/download/v0.23.0/espejote_0.23.0_darwin_arm64.tar.gz"
-      sha256 "3ab3764b7a4495db1438ae4cd94973e4e641bcbca586949d3d0bc7b14af9ac47"
+      url "https://github.com/vshn/espejote/releases/download/v0.23.1/espejote_0.23.1_darwin_arm64.tar.gz"
+      sha256 "8fcb17b9ebcd3e0c2724a8d3b3cd596a0387a5f2870d40a0afce2113f0c8c77d"
 
       define_method(:install) do
         bin.install "espejote"
@@ -34,8 +34,8 @@ class Espejote < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vshn/espejote/releases/download/v0.23.0/espejote_0.23.0_linux_amd64.tar.gz"
-      sha256 "49bae8f93061f22888c504262a355555f790c882c742bed7b7f202b9c940b266"
+      url "https://github.com/vshn/espejote/releases/download/v0.23.1/espejote_0.23.1_linux_amd64.tar.gz"
+      sha256 "7f79377bf9f288360c0699fe849e6f513d6e57292163fd6fc1fea04db9c1b7dd"
       define_method(:install) do
         bin.install "espejote"
         bash_completion.install "contrib/completion/bash/espejote"
@@ -44,8 +44,8 @@ class Espejote < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vshn/espejote/releases/download/v0.23.0/espejote_0.23.0_linux_arm64.tar.gz"
-      sha256 "5528998b8ba1fd6f7109fa220631ba8e88dff6bd1e1f1cf8df812b5744b91b9e"
+      url "https://github.com/vshn/espejote/releases/download/v0.23.1/espejote_0.23.1_linux_arm64.tar.gz"
+      sha256 "bb9879ba5f9944b39fe7e8eb12b317abe675181a84659383a7743f1e2b613ebe"
       define_method(:install) do
         bin.install "espejote"
         bash_completion.install "contrib/completion/bash/espejote"
